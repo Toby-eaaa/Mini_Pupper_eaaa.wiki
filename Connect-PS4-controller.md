@@ -8,3 +8,5 @@ That is why we color-code the controller to a specific Pupper. So Blue Pupper to
 /home/ubuntu/Robotics/QuadrupedRobot/StanfordQuadruped/pupper/HardwareConfig.py
 
 2.	Create a custom color based on the 3 color parameters on both PS4_COLOR and PS4_DEACTIVATED_COLOR. Deactivated should be less bright.
+
+![20220803_114726](https://user-images.githubusercontent.com/111742779/185905640-c74748cf-4689-4d82-b9b4-2e2d914dca80.jpg)

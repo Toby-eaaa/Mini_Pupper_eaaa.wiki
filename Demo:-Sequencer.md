@@ -30,7 +30,7 @@ In the while True loop it it used to tell when to push a button. Like on 53 and 
 if cycle_counter == 50:    
         msg['rx'] = 0.3  
 
-Here it will keep moving right until line 55 and 56:
+Here it will keep moving right (30% speed) until line 55 and 56:
 
 if cycle_counter == 70:    
         msg['rx'] = 0  

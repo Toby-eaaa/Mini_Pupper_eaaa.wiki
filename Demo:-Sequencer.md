@@ -35,7 +35,7 @@ Here it will keep moving right (30% speed) until line 55 and 56:
 if cycle_counter == 70:    
         msg['rx'] = 0  
 
-So for 20 cycles it will keep look more and more right.
+So for 20 cycles it will keep looking more and more right.
 
 REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!
 

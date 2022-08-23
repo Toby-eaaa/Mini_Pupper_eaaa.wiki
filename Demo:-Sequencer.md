@@ -37,7 +37,9 @@ if cycle_counter == 70:
 
 So for 20 cycles it will keep looking more and more right.
 
-REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!
+**REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!**
+***
+
 
 The demo program will go through all the movements the Pupper can do. This will make it easier to find the movement needed.
 ![ps4setup](https://user-images.githubusercontent.com/111742779/186139147-b46a3dbc-b959-444c-8390-77a97573bff7.png)

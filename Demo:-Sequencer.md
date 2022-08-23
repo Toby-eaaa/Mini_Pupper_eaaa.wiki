@@ -42,5 +42,6 @@ So for 20 cycles it will keep looking more and more right.
 
 
 The demo program will go through all the movements the Pupper can do. This will make it easier to find the movement needed.
+
 ![ps4setup](https://user-images.githubusercontent.com/111742779/186139147-b46a3dbc-b959-444c-8390-77a97573bff7.png)
 

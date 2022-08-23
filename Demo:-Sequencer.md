@@ -1,4 +1,5 @@
-The sequencer will imitate the joystick (joystick.py) and send messages (commands) via UDP to run_robot.py.
+The sequencer will imitate the joystick (joystick.py) and send messages via UDP to run_robot.py.
+run_robot.py will then decide what to do based on these messages. 
 
 Every message contains a set with all button conditions:
 

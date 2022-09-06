@@ -10,6 +10,8 @@ Run() will return a dictionary with x and y coordinates.
 In our while loop is where we will use the coords from Run() and make the minipupper move with the Joystick.send method.
 
 To run this demo:
+- Follow the steps in the "DepthAI" setup guide
+
 - import the demo
 - open 2 terminals
 - terminal 1: sudo systemctl stop joystick

@@ -3,7 +3,7 @@
 
   ---- ------------------------------------------------------------------
 
-Download this guide in [PDF-form.]()
+Download this guide in [PDF-form.](Resources/Depthai-Install/media/Depthai-Install.pdf)
 more resources:
 
 https://docs.luxonis.com/projects/api/en/latest/install/

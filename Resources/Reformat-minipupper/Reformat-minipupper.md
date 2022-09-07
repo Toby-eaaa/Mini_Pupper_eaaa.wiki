@@ -3,6 +3,8 @@
 
   ---- ------------------------------------------------------------------
 
+Download this guide in [PDF-form.](media/Reformat_minipupper.pdf)
+
 Initial setup
 
 1.  Go to [[this

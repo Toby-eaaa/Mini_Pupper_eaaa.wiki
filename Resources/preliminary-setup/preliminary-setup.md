@@ -3,6 +3,8 @@
 
   ---- ------------------------------------------------------------------
 
+Download this guide in [PDF-form.](media/Minipupper_preliminary_setup.pdf)
+
 Plug in and turn on your mini-pupper
 
 1.  Make sure you have the necessary equipment:

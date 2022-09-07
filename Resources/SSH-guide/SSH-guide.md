@@ -3,6 +3,8 @@
 
   ---- ------------------------------------------------------------------
 
+Download this guide in [PDF-form.](media/SSH_guide.pdf)
+
 Open the terminal of your chosen OS
 
 1.  Windows:

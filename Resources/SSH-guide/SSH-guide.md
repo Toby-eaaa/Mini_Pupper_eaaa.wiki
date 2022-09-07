@@ -3,7 +3,7 @@
 
   ---- ------------------------------------------------------------------
 
-Download this guide in [PDF-form.](media/SSH_guide.pdf)
+Download this guide in [PDF-form.](Resources/SSH-guide/media/SSH_guide.pdf)
 
 Open the terminal of your chosen OS
 

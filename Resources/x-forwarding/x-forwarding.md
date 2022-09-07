@@ -3,7 +3,7 @@
 
   ---- ------------------------------------------------------------------
 
-Download this guide in [PDF-form.](media/X-forwarding_guide.pdf)
+Download this guide in [PDF-form.](Resources/x-forwarding/media/X-forwarding_guide.pdf)
 
 Note: for this to work, you must be on the same network as the
 minipupper. If in doubt, ask personnel how to make sure you're on the

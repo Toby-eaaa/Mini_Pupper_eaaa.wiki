@@ -3,7 +3,7 @@
 
   ---- ------------------------------------------------------------------
 
-Download this guide in [PDF-form.](media/Reformat_minipupper.pdf)
+Download this guide in [PDF-form.](Resources/Reformat-minipupper/media/Reformat_minipupper.pdf)
 
 Initial setup
 

@@ -3,6 +3,9 @@
 
   ---- ------------------------------------------------------------------
 
+Download this guide in [PDF-form.](Resources/Remote-VSCode/media/Remote_VSCode.pdf)
+
+
 Install Visual Studio Code on your computer
 
 1.  Go to VSCode's

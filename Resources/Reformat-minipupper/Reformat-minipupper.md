@@ -25,9 +25,6 @@ Flash the image onto the sd-card
     ![Billede](./media/image2.png){width="6.5in"
     height="4.219298993875766in"}
 
-```{=html}
-<!-- -->
-```
 4.  Select "Flash from file" and select your os image.
 
 5.  Click on "Select Target" and choose your usb or sd device.

@@ -21,9 +21,7 @@ Plug in and turn on your mini-pupper
 
     -   micro-SD card
 
-```{=html}
-<!-- -->
-```
+
 1.  Change hostname to your teams name or color:
 
     1.  Press the \[Super\] key on your keyboard and type in "settings"
@@ -37,9 +35,7 @@ Plug in and turn on your mini-pupper
 
     4.  Reboot the Raspberry Pi.
 
-```{=html}
-<!-- -->
-```
+
 1.  Enable X forwarding:
 
     1.  Press \[CTRL\] + \[ALT\] + \[T\] on your keyboard to bring up
@@ -58,9 +54,7 @@ Plug in and turn on your mini-pupper
         1.  Ask a teacher or assistant teacher for the relevant
             credentials
 
-    ```{=html}
-    <!-- -->
-    ```
+    
     1.  In the top right corner of the desktop, click "select wireless
         network"
 

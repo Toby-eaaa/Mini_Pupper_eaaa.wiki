@@ -22,9 +22,7 @@ Run the depthai install script
 
     -   git clone https://github.com/luxonis/depthai-experiments
 
-```{=html}
-<!-- -->
-```
+
 1.  Set USB3 Permission rules. Important to check for line-breaks when
     copying into terminal. Unneeded line-breaks in this command will
     cause issues only fixable by reformatting.

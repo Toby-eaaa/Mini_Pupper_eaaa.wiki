@@ -19,9 +19,6 @@ height="2.423086176727909in"}
     2.![](./media/image2.png){width="6.267716535433071in"
     height="3.4639173228346456in"}
 
-```{=html}
-<!-- -->
-```
 1.  MacOS:
 
     1.  Press CMD+Space on your keyboard
@@ -39,9 +36,6 @@ height="3.7419553805774277in"}
     2.![](./media/image4.png){width="5.684383202099737in"
     height="4.025743657042869in"}
 
-```{=html}
-<!-- -->
-```
 1.  Ubuntu:
 
     1.  Press "CTRL" + "ALT" + "T" on your keyboard
@@ -50,9 +44,6 @@ height="3.7419553805774277in"}
         open.![](./media/image5.png){width="6.233731408573928in"
         height="3.6600010936132983in"}
 
-```{=html}
-<!-- -->
-```
 1.  Other/debian
 
     1.  Press the super(windows) key on your Keyboard
@@ -73,9 +64,7 @@ Connect to your RPI via ssh:
     2.  or if you know the RPIs IP-address: "ssh
         ubuntu@\[xxx.xxx.xxx.xxx\]"
 
-```{=html}
-<!-- -->
-```
+
 2.  You should now be prompted for a password. It should look roughly
     like this:\
     ![Billede](./media/image7.png){width="6.267716535433071in"

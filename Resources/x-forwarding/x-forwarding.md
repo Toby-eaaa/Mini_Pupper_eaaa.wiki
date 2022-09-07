@@ -22,9 +22,6 @@ Install an X server for your chosen OS
     2.  When you reach the section regarding putty, you are done and can
         return to this guide.
 
-```{=html}
-<!-- -->
-```
 1.  MacOS:
 
     1.  Go to https://www.xquartz.org\
@@ -41,9 +38,6 @@ See the guide on connecting via SSH if you're unsure how to do this.
     1.  Before connecting we have to map the display writing
         ["]{dir="rtl"}set DISPLAY=localhost:0.0"
 
-    ```{=html}
-    <!-- -->
-    ```
     1.  Write ["]{dir="rtl"}ssh -Y ubuntu@\[hostname\].local"
 
     2.  For password write ["]{dir="rtl"}mangdang" (the typing is

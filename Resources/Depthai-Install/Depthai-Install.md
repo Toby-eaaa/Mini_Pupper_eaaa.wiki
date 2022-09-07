@@ -12,7 +12,7 @@ https://docs.luxonis.com/projects/api/en/latest/tutorials/hello_world/
 
 Run the depthai install script
 
-1.  Get the depthaidependencies install script from [here.](https://github.com/Toby-eaaa/Mini_Pupper_eaaa.wiki/blob/master/Resources/Depthai-Install/media/depthaiDependencies.sh.zip)
+1.  Get the depthaidependencies install script from [here.](Resources/Depthai-Install/media/depthaiDependencies.sh.zip)
 
 2.  Run the following commands:
 

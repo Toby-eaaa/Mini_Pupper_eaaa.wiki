@@ -32,7 +32,7 @@ Plug in and turn on your mini-pupper
     2.  Navigate to the submenu "Sharing" and change the computer name.
 
     3.  Enable "remote login" and "remote desktop". It should look
-        roughly like this:![](./media/image1.png){width="6.5in"
+        roughly like this:![](Resources/Remote-VSCode/media/image1.png){width="6.5in"
         height="2.843089457567804in"}
 
     4.  Reboot the Raspberry Pi.

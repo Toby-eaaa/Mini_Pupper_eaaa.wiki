@@ -12,7 +12,7 @@ https://docs.luxonis.com/projects/api/en/latest/tutorials/hello_world/
 
 Run the depthai install script
 
-1.  Get the depthaidependencies install script from [here.](Resources/Depthai-Install/media/depthaiDependencies.sh)
+1.  Get the depthaidependencies install script from [here.](Resources/Depthai-Install/media/depthaiDependencies.sh) (right click to download.)
 
 2.  Run the following commands:
 

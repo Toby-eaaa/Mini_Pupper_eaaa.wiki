@@ -12,18 +12,24 @@ https://docs.luxonis.com/projects/api/en/latest/install/
 
 https://docs.luxonis.com/projects/api/en/latest/tutorials/hello_world/
 
-Run the depthai install script
+---This guide will setup DepthAI on the miniPupper, which is needed for OAK-D Lite camera ---
+
+***
+
+
+Run the depthai install script on the minipupper
 
 1.  Get the depthaidependencies install script from [here.](Resources/Depthai-Install/media/depthaiDependencies.sh) (right click to download.)
 
 2.  Run the following commands:
 
-    -   bash depthaiDependencies.sh
+    -   open a terminal
 
-    -   python3 -m pip install numpy opencv-python depthai blobconverter
-        --user
+    -   bash depthaiDependencies.sh (this will take a bit of time)
 
-    -   git clone https://github.com/luxonis/depthai-experiments
+    -   python3 -m pip install numpy opencv-python depthai blobconverter --user
+
+    -   git clone https://github.com/luxonis/depthai-experiments (remember to navigate to where you want the demo's)
 
 
 1.  Set USB3 Permission rules. Important to check for line-breaks when

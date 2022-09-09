@@ -22,7 +22,3 @@ In disp = ST7789() write 27, 24, 26 (specifies connection with display):
 To run the program and display the demo picture:
 
 “sudo python3 demo.py”
-
-“Ctrl + c” to stop the demo program (picture will still be there until a new is send to the display).
-
-This demo.py shows the functions to use the display.

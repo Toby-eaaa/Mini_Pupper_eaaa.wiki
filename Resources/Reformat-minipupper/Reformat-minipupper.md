@@ -15,8 +15,7 @@ Initial setup
 
 2.  Download the newest version available with controller support. In
     our case it's
-    "v2.0.1_minipupper_v1&v2_Controller"![Billede](./media/image1.png){width="6.305555555555555in"
-    height="3.8333333333333335in"}
+    "v2.0.1_minipupper_v1&v2_Controller"![Billede](Resources/Reformat-minipupper/media/image1.png)
 
 3.  Download and install
     [[balenaEtcher]{.underline}](https://www.balena.io/etcher/?) for
@@ -26,8 +25,7 @@ Flash the image onto the sd-card
 
 1.  Once balenaEtcher is installed, you can open it the same way you
     opened Terminal. It should look like this:
-    ![Billede](./media/image2.png){width="6.5in"
-    height="4.219298993875766in"}
+    ![Billede](Resources/Reformat-minipupper/media/image2.png)
 
 4.  Select "Flash from file" and select your os image.
 

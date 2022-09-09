@@ -1,3 +1,5 @@
+  # Initial minipupper setup
+  
   ---- ------------------------------------------------------------------
        It's important to start early!
 

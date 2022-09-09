@@ -1,3 +1,5 @@
+  # Guide to reformatting your minipupper
+
   ---- ------------------------------------------------------------------
        Don't you dare go hollow!
 

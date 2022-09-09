@@ -1,7 +1,9 @@
-  ---- ------------------------------------------------------------------
+  # Installing depthai and camera drivers
+  
+  ---- ------------------------------------
        I'm afraid I can't let you do that.
 
-  ---- ------------------------------------------------------------------
+  ---- -------------------
 
 Download this guide in [PDF-form.](Resources/Depthai-Install/media/Depthai-Install.pdf)
 more resources:

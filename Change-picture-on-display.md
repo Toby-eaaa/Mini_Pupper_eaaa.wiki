@@ -7,6 +7,8 @@ Path:
 Write “ls” to see there is a demo.py program and a dog.png picture.
 
  
+***
+
 Open the code with:
 
 * "sudo nano demo.py"

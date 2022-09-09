@@ -39,7 +39,7 @@ if cycle_counter == 70:
 
 So for 20 cycles it will keep looking more and more right.
 
-<p>**REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!**
+<p style="color:red;">**REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!**
 *** </p>
 
 

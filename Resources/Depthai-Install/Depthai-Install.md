@@ -25,11 +25,13 @@ Run the depthai install script on the minipupper
 
     -   open a terminal
 
-    -   bash depthaiDependencies.sh (this will take a bit of time)
+    -   "bash depthaiDependencies.sh" (this will take a bit of time)
 
-    -   python3 -m pip install numpy opencv-python depthai blobconverter --user
+    -   "python3 -m pip install numpy opencv-python depthai blobconverter --user"
 
-    -   git clone https://github.com/luxonis/depthai-experiments (remember to navigate to where you want the demo's)
+    -   Navigate to where you want the demo's
+
+    -   "git clone https://github.com/luxonis/depthai-experiments"
 
 
 1.  Set USB3 Permission rules. Important to check for line-breaks when

@@ -39,11 +39,22 @@ if cycle_counter == 70:
 
 So for 20 cycles it will keep looking more and more right.
 
-<p style="color:red;">**REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!**
-*** </p>
+**REMEMBER TO STOP THE MOTION AGAIN! IT DOESN'T KNOW WHEN TO STOP BY ITSELF AND CAN OVERLOAD THE SERVOS!!!**
+*** 
 
 
 The demo program will go through all the movements the Pupper can do. This will make it easier to find the movement needed.
+
+
+To run this demo:
+1. Open 2 terminals
+2. Terminal 1: navigate to /Robotics/QuadrupedRobot/StanfordQuadruped/
+3. Terminal 1: "sudo systemctl stop joystick"
+4. Terminal 1: "sudo systemctl stop robot"
+5. Terminal 1: "sudo python3 run_robot.py"
+6. Terminal 2: navigate to sequencer.py demo (/Robotics/QuadrupedRobot/EAAA folder)
+7. Terminal 2: "python3 sequencer.py"
+
 
 ![ps4setup](https://user-images.githubusercontent.com/111742779/186139147-b46a3dbc-b959-444c-8390-77a97573bff7.png)
 

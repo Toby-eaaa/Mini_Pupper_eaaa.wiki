@@ -5,10 +5,14 @@ The controller will connect to the first available Pupper, which can be any Pupp
 That is why we color-code the controller to a specific Pupper. So Blue Pupper to Blue controller and so on.
 
 1.	Connect to the Pupper and navigate to this folder and edit HardwareConfig.py:
-/home/ubuntu/Robotics/QuadrupedRobot/StanfordQuadruped/pupper/
+/home/ubuntu/Robotics/QuadrupedRobot/StanfordQuadruped/pupper
+
 "sudo nano HardwareConfig.py"
 
 2.	Create a custom color based on the 3 color parameters on both PS4_COLOR and PS4_DEACTIVATED_COLOR. Deactivated should be less bright.
+
+[CTRL] + [o], then [Enter] to save.
+[CTRL] + [x] to exit.
 
 ![20220803_114726](https://user-images.githubusercontent.com/111742779/185905640-c74748cf-4689-4d82-b9b4-2e2d914dca80.jpg)
 [new screenshot]

@@ -16,6 +16,7 @@ That is why we color-code the controller to a specific Pupper. So Blue Pupper to
 
 
 3. Restart robot service to see changes
+
 "sudo systemctl stop robot"
 
 "sudo systemctl start robot"

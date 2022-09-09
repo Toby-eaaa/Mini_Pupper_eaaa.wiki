@@ -15,12 +15,10 @@ Open the terminal of your chosen OS
     2.  Type in "cmd. You should see a variation of cmd.exe or an item
         named "command prompt"
 
-![Billede](./media/image1.png){width="6.267716535433071in"
-height="2.423086176727909in"}
+![Billede](Resources/SSH-guide/media/image1.png)
 
 1.  Click it to open Command Prompt. You should now be ready for step
-    2.![](./media/image2.png){width="6.267716535433071in"
-    height="3.4639173228346456in"}
+    2.![](Resources/SSH-guide/media/image2.png)
 
 1.  MacOS:
 
@@ -29,31 +27,27 @@ height="2.423086176727909in"}
     2.  Search for ["]{dir="rtl"}Terminal". It should look roughly like
         this:
 
-![Billede](./media/image3.png){width="5.467948381452318in"
-height="3.7419553805774277in"}
+![Billede](Resources/SSH-guide/media/image3.png)
 
 1.  Find the item named "Terminal", mark it and either click it or press
     "Enter" on your keyboard to open it.
 
 2.  You should now have a terminal window open and be ready for step
-    2.![](./media/image4.png){width="5.684383202099737in"
-    height="4.025743657042869in"}
+    2.![](.Resources/SSH-guide/media/image4.png)
 
 1.  Ubuntu:
 
     1.  Press "CTRL" + "ALT" + "T" on your keyboard
 
     2.  You should now have a terminal window
-        open.![](./media/image5.png){width="6.233731408573928in"
-        height="3.6600010936132983in"}
+        open.![](Resources/SSH-guide/media/image5.png)
 
 1.  Other/debian
 
     1.  Press the super(windows) key on your Keyboard
 
     2.  Search for
-        "Terminal"![](./media/image6.png){width="6.267716535433071in"
-        height="2.332872922134733in"}
+        "Terminal"![](Resources/SSH-guide/media/image6.png)
 
     3.  Press "Enter" on your keyboard. You should now have a terminal
         window open
@@ -70,7 +64,6 @@ Connect to your RPI via ssh:
 
 2.  You should now be prompted for a password. It should look roughly
     like this:\
-    ![Billede](./media/image7.png){width="6.267716535433071in"
-    height="3.283617672790901in"}\
+    ![Billede](Resources/SSH-guide/media/image7.png)\
     Type in the password you've been given. It should be "mangdang" if
     you haven't received a different password from the Hackathon team.

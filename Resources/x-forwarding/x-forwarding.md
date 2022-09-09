@@ -20,8 +20,7 @@ Install an X server for your chosen OS
         and follow the steps. when you get to the step where it asks for
         firewall permissions, you must enable private network access as
         well as public:
-        ![Billede](./media/image1.png){width="5.182334864391951in"
-        height="3.7152766841644795in"}
+        ![Billede](Resources/x-forwarding/media/image1.png)
 
     2.  When you reach the section regarding putty, you are done and can
         return to this guide.
@@ -47,5 +46,4 @@ See the guide on connecting via SSH if you're unsure how to do this.
     2.  For password write ["]{dir="rtl"}mangdang" (the typing is
         invisible) and press ENTER
 
-![Billede](./media/image2.png){width="6.4998611111111115in"
-height="1.1201891951006124in"}
+![Billede](Resources/x-forwarding/media/image2.png)

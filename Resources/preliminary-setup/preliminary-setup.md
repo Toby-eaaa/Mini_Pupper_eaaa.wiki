@@ -49,21 +49,12 @@ Plug in and turn on your mini-pupper
 
     3.  Enter "xhost +" this enables access from any external client.
 
-2.  Network acces:
+2.  Network access:
 
-    1.  You should already have access to the internet, but if you
-        don't:
-
-        1.  Ask a teacher or assistant teacher for the relevant
-            credentials
-
-    
+     
     1.  In the top right corner of the desktop, click "select wireless
         network"
 
-    2.  This should bring up a menu where you can find the relevant
-        network
+    2.  When it asks, type in the relevant password.
 
-    3.  When it asks, type in the relevant password.
-
-    4.  If there is any trouble, don't hesitate to ask for help.
+    

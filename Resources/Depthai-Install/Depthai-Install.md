@@ -53,3 +53,17 @@ Run the depthai install script on the minipupper
     -   cd gen2- xxxx
 
     -   python3 main.py
+
+3.  This step will restart the Pupper and replace some i2c files. This is needed to reconnect to the custom PCB on the Pupper.
+
+    -   open terminal and write "reboot"
+
+    -   download "https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/Replace_i2c.sh"
+
+    -   run bash file: "sudo bash Replace_i2c.sh"
+
+    -   reboot again: "reboot"
+
+    -   Now the i2c connection should be running again, test by running the calibration_tool.py
+
+

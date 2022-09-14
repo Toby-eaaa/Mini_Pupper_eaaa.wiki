@@ -20,3 +20,4 @@ To run this demo:
 
 - terminal 2: python3 demo_name.py
 
+![Pupper and cam](https://i.gyazo.com/78933e949b726529e436a9b8ad2f5cf4.jpg)

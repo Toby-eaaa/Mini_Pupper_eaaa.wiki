@@ -23,4 +23,4 @@ In disp = ST7789() write 27, 24, 26 (specifies connection with display):
 
 To run the program and display the demo picture:
 
-“sudo python3 demo.py”
+`sudo python3 demo.py`

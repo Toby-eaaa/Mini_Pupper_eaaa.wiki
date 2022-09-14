@@ -37,7 +37,10 @@ on the upper left and proceed with this guide.
 
 4.  Select the top option and press \[enter\].
 
-5.  Type in the "ssh \[user\]@\[host\].local" command that you learned
+5.  Type in the 
+
+        ssh [user]@[host].local 
+    command that you learned
     in the SSH tutorial and press \[enter\]
 
 6.  Repeat steps 2-4 again. This time you should be able to see a list

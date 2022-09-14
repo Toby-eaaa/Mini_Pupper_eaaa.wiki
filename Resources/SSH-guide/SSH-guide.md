@@ -24,7 +24,7 @@ Open the terminal of your chosen OS
 
     1.  Press CMD+Space on your keyboard
 
-    2.  Search for ["]{dir="rtl"}Terminal". It should look roughly like
+    2.  Search for "Terminal". It should look roughly like
         this:
 
 ![Billede](Resources/SSH-guide/media/image3.png)
@@ -56,10 +56,11 @@ Connect to your RPI via ssh:
 
 1.  In your terminal of choice, type either:
 
-    1.  "ssh ubuntu@\[hostname\].local"
+    1.          ssh ubuntu@[hostname].local
 
-    2.  or if you know the RPIs IP-address: "ssh
-        ubuntu@\[xxx.xxx.xxx.xxx\]"
+    2.  or if you know the RPIs IP-address:   
+    
+            ssh ubuntu@[xxx.xxx.xxx.xxx]
 
 
 2.  You should now be prompted for a password. It should look roughly

@@ -44,10 +44,16 @@ Plug in and turn on your mini-pupper
     1.  Press \[CTRL\] + \[ALT\] + \[T\] on your keyboard to bring up
         the terminal
 
-    2.  Enter "sudo ln -s /home/ubuntu/.Xauthority /root/.Xauthority"
+    2.  Enter:
+
+            sudo ln -s /home/ubuntu/.Xauthority /root/.Xauthority
         This bridges the host files for user and root.
 
-    3.  Enter "xhost +" this enables access from any external client.
+    3.  Enter:  
+
+            xhost +   
+
+    this enables access from any external client.
 
 2.  Network access:
 

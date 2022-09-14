@@ -56,8 +56,8 @@ To run this demo:
         sudo python3 run_robot.py  
 3. Terminal 2: 
 
-        cd /Robotics/QuadrupedRobot/EAAA folder)
-        "python3 sequencer.py"
+        cd /Robotics/QuadrupedRobot/EAAA folder)  
+        python3 sequencer.py
 
 
 ![ps4setup](https://user-images.githubusercontent.com/111742779/186139147-b46a3dbc-b959-444c-8390-77a97573bff7.png)

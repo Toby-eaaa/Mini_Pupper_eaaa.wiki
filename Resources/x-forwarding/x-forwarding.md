@@ -38,12 +38,17 @@ See the guide on connecting via SSH if you're unsure how to do this.
 
 2.  Connect to your RPI with X-forwarding.
 
-    1.  Before connecting we have to map the display writing
-        ["]{dir="rtl"}set DISPLAY=localhost:0.0"
+    1.  Before connecting we have to map the display writing  
 
-    1.  Write ["]{dir="rtl"}ssh -Y ubuntu@\[hostname\].local"
+            set DISPLAY=localhost:0.0
 
-    2.  For password write ["]{dir="rtl"}mangdang" (the typing is
-        invisible) and press ENTER
+    1.  Write  
+            
+            ssh -Y ubuntu@[hostname].local
+
+    2.  For password write 
+    
+            mangdang  
+        (the typing is invisible) and press ENTER
 
 ![Billede](Resources/x-forwarding/media/image2.png)

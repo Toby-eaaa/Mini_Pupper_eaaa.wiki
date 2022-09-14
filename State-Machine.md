@@ -29,3 +29,6 @@ In sequencer_with_state a function is made to read the txt file:
 The function is called:
 
     state = read_from_txt()
+
+
+### More about write/read to txt: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Write-Read-txt)

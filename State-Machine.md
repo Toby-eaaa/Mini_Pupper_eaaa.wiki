@@ -32,3 +32,5 @@ The function is called:
 
 
 ### More about write/read to txt: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Write-Read-txt)
+### State demo in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/tree/main/Robotics/QuadrupedRobot/EAAA/using_states)
+

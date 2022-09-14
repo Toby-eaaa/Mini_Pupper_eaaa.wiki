@@ -15,7 +15,7 @@ Open the code with:
 
 In disp = ST7789() write 27, 24, 26 (specifies connection with display):
 
-* ST7789(27, 24, 26)
+![Main](https://i.gyazo.com/7f343c759483aa991c42ed01831815df.png)
  
 “Ctrl + o“ and Enter for save.
 “Ctrl + x“ for exit.

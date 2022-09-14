@@ -13,10 +13,13 @@ To run this demo:
 - Follow the steps in the "DepthAI" setup guide
 
 - import the demo
-- open 2 terminals
-- terminal 1: sudo systemctl stop joystick
-- terminal 1: sudo systemctl stop robot
-- terminal 1: sudo python3 run_robot.py  (navigate to file first)
+- open 2 terminals  
 
-- terminal 2: python3 demo_name.py
+        sudo systemctl stop joystick  
+        sudo systemctl stop robot  
+        sudo python3 run_robot.py  
+
+(navigate to file first)
+
+    python3 demo_name.py
 

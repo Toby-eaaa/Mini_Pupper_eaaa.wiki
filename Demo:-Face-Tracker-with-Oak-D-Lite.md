@@ -22,6 +22,6 @@ To run this demo:
 - terminal 1: `sudo systemctl stop robot`
 - terminal 1: `sudo python3 run_robot.py`  (navigate to file first)
 
-- terminal 2: `python3 demo_name.py`
+- terminal 2: `python3 OAK_D_demo.py`
 
 ![Pupper and cam](https://i.gyazo.com/78933e949b726529e436a9b8ad2f5cf4.jpg)

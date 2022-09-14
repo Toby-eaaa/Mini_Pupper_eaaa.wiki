@@ -9,6 +9,10 @@ Run() will return a dictionary with x and y coordinates.
 
 In our while loop is where we will use the coords from Run() and make the minipupper move with the Joystick.send method.
 
+
+***
+
+
 To run this demo:
 - Follow the steps in the "DepthAI" setup guide
 
@@ -23,3 +27,5 @@ To run this demo:
 
     python3 demo_name.py
 
+
+![Pupper and cam](https://i.gyazo.com/78933e949b726529e436a9b8ad2f5cf4.jpg)

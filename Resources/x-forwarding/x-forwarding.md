@@ -1,4 +1,4 @@
-  # How to forward X11 without even trying
+  # X server forwarding
   
   ---- ------------------------------------------------------------------
        Xeyes see you!

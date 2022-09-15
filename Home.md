@@ -1,2 +1,22 @@
 # Welcome to the Mini_Pupper_eaaa wiki!
-## this wiki is intended to supplement Mangdang's resources on the minipupper.
+# this wiki is intended to supplement Mangdang's resources on the minipupper.
+
+## Wiki Contents
+
+### Guides:
+* Initial minipupper system config  
+* How to reformat minipupper  
+* SSH connection guide  
+* X-forwarding guide  
+* Remote coding via VSCode
+* Transfer data between services
+* Depthai installation guide
+* Change what's displayed on the lcd
+* Connect ps4 controller
+
+### Demos:  
+* Face-Tracker with OAK-D lite
+* Sequencer (Joystick remap)
+* State-Machine demo (Embedded programming 101)
+
+### Resources:  

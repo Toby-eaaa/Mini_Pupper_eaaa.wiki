@@ -1,4 +1,4 @@
-  # The hitchhikers guide to connecting a terminal to your dog via SSH
+  # SSH connection guide
   ---- ------------------------------------------------------------------
        The meaning of life is the number 42!
 

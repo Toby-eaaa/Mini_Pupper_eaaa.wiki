@@ -1,4 +1,4 @@
-  # Guide to reformatting your minipupper
+  # How to reformat minipupper
 
   ---- ------------------------------------------------------------------
        Don't you dare go hollow!

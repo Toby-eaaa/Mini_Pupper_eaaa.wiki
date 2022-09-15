@@ -1,4 +1,4 @@
-  # Initial minipupper setup
+  # Initial minipupper system config
   
   ---- ------------------------------------------------------------------
        It's important to start early!

@@ -4,7 +4,7 @@
 ## Wiki Contents
 
 ### Guides:
-* Initial minipupper system config  
+* [Initial minipupper system config](Resources/preliminary-setup/preliminary-setup.md)  
 * How to reformat minipupper  
 * SSH connection guide  
 * X-forwarding guide  
@@ -20,3 +20,9 @@
 * State-Machine demo (Embedded programming 101)
 
 ### Resources:  
+* Google Drive
+* Homepage
+* Discord 1
+* Discord 2
+* Github Mangdang
+* Github Depthai

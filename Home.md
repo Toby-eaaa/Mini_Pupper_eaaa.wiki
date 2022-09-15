@@ -4,7 +4,7 @@
 ## Wiki Contents
 
 ### Guides:
-* [Initial minipupper system config](Resources/preliminary-setup/preliminary-setup.md)  
+* [Initial minipupper system config](Resources/preliminary-setup/preliminary-setup)  
 * How to reformat minipupper  
 * SSH connection guide  
 * X-forwarding guide  

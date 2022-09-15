@@ -7,7 +7,7 @@
 * [[Initial minipupper system config|Preliminary setup]]
 * [[How to reformat minipupper|Reformat minipupper]]  
 * [[SSH connection guide|SSH guide]]  
-* [[X-forwarding guide|x forwarding]]  
+* [[X-forwarding guide|X11 forwarding]]  
 * [[Remote coding via VSCode|X11 forwarding]]
 * [[Transfer data between services|Write Read txt]]
 * [[Depthai installation guide|Depthai install]]

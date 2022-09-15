@@ -5,19 +5,19 @@
 
 ### Guides:
 * [[Initial minipupper system config|Preliminary setup]]
-* How to reformat minipupper  
-* SSH connection guide  
-* X-forwarding guide  
-* Remote coding via VSCode
-* Transfer data between services
-* Depthai installation guide
-* Change what's displayed on the lcd
-* Connect ps4 controller
+* [[How to reformat minipupper|Reformat minipupper]]  
+* [[SSH connection guide|SSH guide]]  
+* [[X-forwarding guide|x forwarding]]  
+* [[Remote coding via VSCode|X11 forwarding]]
+* [[Transfer data between services|Write Read txt]]
+* [[Depthai installation guide|Depthai install]]
+* [[Change what's displayed on the lcd|Change picture on display]]
+* [[Connect ps4 controller|Connect PS4 controller]]
 
 ### Demos:  
-* Face-Tracker with OAK-D lite
-* Sequencer (Joystick remap)
-* State-Machine demo (Embedded programming 101)
+* [[Face-Tracker with OAK-D lite|Demo: Face Tracker with Oak D Lite]]
+* [[Sequencer (Joystick remap)|Demo: Sequencer]]
+* [[State-Machine demo (Embedded programming 101)|State Machine]]
 
 ### Resources:  
 * Google Drive

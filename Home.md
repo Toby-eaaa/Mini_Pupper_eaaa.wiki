@@ -16,7 +16,7 @@ Teaches how to work on the pupper remotely.
 * [[X-forwarding guide|X11 forwarding]]  
 
 How to run programmes with Graphical User Interfaces via SSH.
-* [[Remote coding via VSCode|X11 forwarding]]
+* [[Remote coding via VSCode|Remote-VSCode]]
 
 Guide to simplifying and easing your remote work-process.
 * [[Transfer data between services|Write Read txt]]

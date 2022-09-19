@@ -36,6 +36,8 @@ Plug in and turn on your mini-pupper
     3.  Enable "remote login" and "remote desktop". It should look
         roughly like this:![](Resources/preliminary-setup/media/image1.png)
 
+1. Set location, keyboard format and date&time.
+
     4.  Reboot the Raspberry Pi.
 
 

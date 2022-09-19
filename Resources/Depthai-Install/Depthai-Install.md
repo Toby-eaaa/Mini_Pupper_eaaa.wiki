@@ -28,7 +28,7 @@ Run the depthai install script on the minipupper
             bash depthaiDependencies.sh  
         (this will take a bit of time)
 
-            python3 -m pip install numpy opencv-python depthai blobconverter --user
+            sudo python3 -m pip install numpy opencv-python depthai blobconverter
 
     -   Navigate to where you want the demo's
 

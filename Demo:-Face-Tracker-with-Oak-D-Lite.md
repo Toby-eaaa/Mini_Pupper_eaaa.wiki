@@ -1,4 +1,4 @@
-### Face tracker demo in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/using_states/OAK_D_Lite_Face_Tracking_demo_with_states.py)
+### Face tracker demo in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/OAK_D_Lite_Face_Tracking_demo.py)
 
 In this demo the minipupper will track your face and using coords from the camera move accordingly.
 

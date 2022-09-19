@@ -3,10 +3,10 @@ The Pupper has 3 states:
 2. Activated, ready to move. The face is yellow with black eyes.
 3. Trot mode. The Pupper is walking on the spot.
 
-To keep track of the state between programs a function can be added to run_robot that saves the state in a txt file.
+To keep track of the state between programs, a function can be added to run_robot that saves the state in a txt file.
 This file can be accessed by other programs to see what state the Pupper is in at the moment.
 
-In run_robot. Function to save "x" as a state to State.txt:
+In run_robot: Function to save "x" as a state to State.txt:
 
     def write_state_to_txt(x):
 	    file1 = open("State.txt", "w")

@@ -1,7 +1,7 @@
   # Initial minipupper system config
   
   ---- ------------------------------------------------------------------
-       It's important to start early!
+       It's important to start early in the morning!
 
   ---- ------------------------------------------------------------------
 

@@ -18,6 +18,9 @@ Teaches how to work on the pupper remotely.
 How to run programmes with Graphical User Interfaces via SSH.
 * [[Remote coding via VSCode|Remote-VSCode]]
 
+How to calibrate the Pupper:
+* [[Calibration:|Calibration]]  
+
 Guide to simplifying and easing your remote work-process.
 * [[Transfer data between services|Write Read txt]]
 

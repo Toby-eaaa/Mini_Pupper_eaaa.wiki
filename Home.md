@@ -40,6 +40,7 @@ How to use the implemented states:
 * [[Change what's displayed on the LCD|Demo: Change picture on display]]
 * [[Face-Tracker with OAK-D lite|Demo: Face Tracker with Oak D Lite]]
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]
+* [[Lidar demo with okdo|Demo: Lidar 360 distance measurements]]
 
 
 ### Resources:  

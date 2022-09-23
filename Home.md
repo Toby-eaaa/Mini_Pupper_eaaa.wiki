@@ -14,7 +14,7 @@ Teaches how to work on the pupper remotely.
 * [[X-forwarding guide|Setup: X11 forwarding]] 
 
 Helps inter-program communication without having to rewrite a ton of code.
-* [[Depthai installation guide|Setup: Depthai install]]
+* [[Depthai installation guide|Setup: DepthAI camera software]]
 * [[Connect ps4 controller|Setup: Connect PS4 controller]]
 
 ### Guides:

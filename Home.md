@@ -19,6 +19,9 @@ Download and install needed software for AI camera
 Change color on controller.
 * [[Connect ps4 controller|Setup: Connect PS4 controller]]
 
+Prepare pupper for using Lidar.
+* [[Lidar setup|Setup: Lidar]]
+
 ### Guides:
  
 Start over and reformat SD card:

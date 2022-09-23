@@ -30,13 +30,14 @@ Use VScode from a laptop as IDE and live code on pupper.
 How to calibrate the Pupper:
 * [[Calibration|Guide: Calibration]]  
 
-Guide to simplifying and easing your remote work-process. // edit please
+Transfer data between programs using txt files:
 * [[Transfer data between services|Guide: Write Read txt]]
 
-* [[State-Machine demo (Embedded programming 101)|Guide: State Machine]]
+How to use the implemented states:
+* [[State-Machine (Embedded programming 101)|Guide: State Machine]]
 
 ### Demos:  
-* [[Change what's displayed on the lcd|Demo: Change picture on display]]
+* [[Change what's displayed on the LCD|Demo: Change picture on display]]
 * [[Face-Tracker with OAK-D lite|Demo: Face Tracker with Oak D Lite]]
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]
 

@@ -31,7 +31,7 @@ How to calibrate the Pupper:
 * [[Calibration|Guide: Calibration]]  
 
 Transfer data between programs using txt files:
-* [[Transfer data between services|Guide: Write Read txt]]
+* [[Transfer data between services|Guide: Write Read / txt]]
 
 How to use the implemented states:
 * [[State-Machine (Embedded programming 101)|Guide: State Machine]]

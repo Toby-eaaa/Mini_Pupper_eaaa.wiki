@@ -26,10 +26,10 @@ Guide to simplifying and easing your remote work-process.
 
 Helps inter-program communication without having to rewrite a ton of code.
 * [[Depthai installation guide|Depthai install]]
-* [[Change what's displayed on the lcd|Change picture on display]]
 * [[Connect ps4 controller|Connect PS4 controller]]
 
 ### Demos:  
+* [[Change what's displayed on the lcd|Change picture on display]]
 * [[Face-Tracker with OAK-D lite|Demo: Face Tracker with Oak D Lite]]
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]
 * [[State-Machine demo (Embedded programming 101)|State Machine]]

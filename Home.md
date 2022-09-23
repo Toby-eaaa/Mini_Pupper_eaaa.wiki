@@ -4,25 +4,27 @@
 ## Wiki Contents
 
 ### Setup:
-Start here
+What to do after turning on the minipupper for the very first time
 * [[Initial minipupper system config:|Setup: Initial minipupper]] 
 
-Covers how to start over entirely
+Work on the pupper remotely.
 * [[SSH connection guide|Setup: SSH]] 
 
-Teaches how to work on the pupper remotely.
+How to run programmes with Graphical User Interfaces via SSH.
 * [[X-forwarding guide|Setup: X11 forwarding]] 
 
-Helps inter-program communication without having to rewrite a ton of code.
+Download and install needed software for AI camera
 * [[Depthai installation guide|Setup: DepthAI camera software]]
+
+Change color on controller.
 * [[Connect ps4 controller|Setup: Connect PS4 controller]]
 
 ### Guides:
  
-What to do after turning on the minipupper for the very first time
+Start over and reformat SD card:
 * [[How to reformat minipupper:|Guide: Reformat minipupper (flash sd)]]  
 
-How to run programmes with Graphical User Interfaces via SSH.
+Use VScode from a laptop as IDE and live code on pupper.
 * [[Remote coding via VSCode|Guide: Remote-VSCode (optional)]]
 
 How to calibrate the Pupper:

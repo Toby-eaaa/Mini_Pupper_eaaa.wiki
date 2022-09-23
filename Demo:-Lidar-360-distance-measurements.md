@@ -8,9 +8,9 @@ The demo will use the angle, distance, and confidence measured by the Lidar and 
 
 The data is 1 list consisting of 3 lists:
 
-    dat[0][0] is the angle
-    dat[1][0] is the distance
-    dat[2][0] is the confidende
+    dat[0][x] is the angle
+    dat[1][x] is the distance
+    dat[2][x] is the confidende
 
 The program will first check if anything is less than 100mm to the pupper, and the confidence is more than 200
 

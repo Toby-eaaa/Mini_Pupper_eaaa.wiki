@@ -1,6 +1,8 @@
 # Welcome to the Mini_Pupper_eaaa wiki!
-# this wiki is intended to supplement Mangdang's resources on the minipupper.
-# Our work is placed in the folder EAAA main/Robotics/QuadrupedRobot/EAAA
+## This wiki is intended to supplement Mangdang's resources on the minipupper.
+Our work is placed in the folder EAAA: **main/Robotics/QuadrupedRobot/EAAA**
+
+
 ## Wiki Contents
 
 ### Setup:

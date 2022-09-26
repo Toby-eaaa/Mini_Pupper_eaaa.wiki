@@ -45,6 +45,8 @@ How to use the implemented states:
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]
 * [[Lidar demo with okdo|Demo: Lidar 360 distance measurements]]
 
+### New to Ubuntu? Here are some good links to get you started:
+* [Cheat sheet](https://www.guru99.com/linux-commands-cheat-sheet.html)
 
 ### Resources:  
 * [Google Drive](https://drive.google.com/drive/folders/12FDFbZzO61Euh8pJI9oCxN-eLVm5zjyi?usp=sharing)

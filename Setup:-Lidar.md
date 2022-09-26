@@ -11,6 +11,7 @@ Remove it and pres "y" when asking to continue :
 
     sudo apt-get remove brltty
 
+Plug in the OKDO lidar to a USB port.
 To find the connected Serial port use grep:
 
     sudo dmesg | grep tty

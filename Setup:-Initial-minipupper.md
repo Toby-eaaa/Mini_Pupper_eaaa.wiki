@@ -26,7 +26,7 @@ Plug in and turn on your mini-pupper
     -   micro-SD card
 
 
-1.  Change hostname to your teams name or color:
+1.  Change hostname for easy SSH communication:
 
     1.  Press the \[Super\] key on your keyboard and type in "settings"
         and press enter

@@ -1,6 +1,6 @@
-## Lidar demo in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/lidar_demo_with_states.py)
+## Lidar demo python file: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/lidar_demo_with_states.py)
 
-## Needed python program in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/okdoLidar.py)
+## OkdoLidar.py: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/okdoLidar.py)
 
 ## Setup the Lidar and serial communication: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Setup:-Lidar)
 

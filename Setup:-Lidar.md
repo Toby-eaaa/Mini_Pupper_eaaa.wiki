@@ -7,7 +7,7 @@ A Serial Adapter Module is used to connect the Lidar to the Raspberry Pi's USB p
 
 For the Raspberry Pi to be able to get data from the USB port, brltty needs to be removed.
 "BRLTTY is a background process (daemon) which provides access to the Linux/Unix console (when in text mode) for a blind person using a refreshable braille display"
-Remove it:
+Remove it and pres "y" when asking to continue :
 
     sudo apt-get remove brltty
 

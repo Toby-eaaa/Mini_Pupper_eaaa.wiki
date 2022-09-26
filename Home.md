@@ -1,35 +1,35 @@
 # Welcome to the Mini_Pupper_eaaa wiki!
-## This wiki is intended to supplement Mangdang's resources on the minipupper.
+## This wiki is intended to supplement Mangdang's resources on the Mini Pupper.
 Our work is placed in the folder EAAA: **main/Robotics/QuadrupedRobot/EAAA**
 
 
 ## Wiki Contents
 
 ### Setup:
-What to do after turning on the minipupper for the very first time
+What to do after turning on the Pupper for the very first time
 * [[Initial minipupper system config:|Setup: Initial minipupper]] 
 
-Work on the pupper remotely.
+Work on the Pupper remotely.
 * [[SSH connection guide|Setup: SSH]] 
 
-How to run programmes with Graphical User Interfaces via SSH.
+How to run programs with Graphical User Interfaces via SSH.
 * [[X-forwarding guide|Setup: X11 forwarding]] 
 
-Download and install needed software for AI camera
+Download and install the needed software for the AI camera
 * [[Depthai installation guide|Setup: DepthAI camera software]]
 
-Change color on controller.
+Change the color on the controller.
 * [[Connect ps4 controller|Setup: Connect PS4 controller]]
 
-Prepare pupper for using Lidar.
+Prepare Pupper for using Lidar.
 * [[Lidar setup|Setup: Lidar]]
 
 ### Guides:
  
 Start over and reformat SD card:
-* [[How to reformat minipupper:|Guide: Reformat minipupper (flash sd)]]  
+* [[How to reformat Pupper:|Guide: Reformat minipupper (flash sd)]]  
 
-Use VScode from a laptop as IDE and live code on pupper.
+Use VScode from a laptop as IDE and live code on Pupper.
 * [[Remote coding via VSCode|Guide: Remote-VSCode (optional)]]
 
 How to calibrate the Pupper:
@@ -42,6 +42,7 @@ How to use the implemented states:
 * [[State-Machine (Embedded programming 101)|Guide: State Machine]]
 
 ### Demos:  
+Custom demo programs to get you started on working with the Pupper and sensors:
 * [[Change what's displayed on the LCD|Demo: Change picture on display]]
 * [[Face-Tracker with OAK-D lite|Demo: Face Tracker with Oak D Lite]]
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]

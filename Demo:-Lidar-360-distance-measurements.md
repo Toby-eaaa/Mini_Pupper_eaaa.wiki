@@ -1,4 +1,4 @@
-## Lidar demo python file: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/lidar_demo_with_states.py)
+## Lidar demo: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/lidar_demo_with_states.py)
 
 ## OkdoLidar.py: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/okdoLidar.py)
 

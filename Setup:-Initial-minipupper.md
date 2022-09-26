@@ -28,7 +28,7 @@ Plug in and turn on your mini-pupper
 
 1.  Change hostname for easy SSH communication:
 
-    1.  Press the \[Super\] key on your keyboard and type in "settings"
+    1.  Press the \[Super\] (windows) key on your keyboard and type in "settings"
         and press enter
 
     2.  Navigate to the submenu "Sharing" and change the computer name.

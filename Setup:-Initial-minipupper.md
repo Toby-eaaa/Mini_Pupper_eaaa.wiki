@@ -7,9 +7,7 @@
 
 Download this guide in [PDF-form.](Resources/preliminary-setup/media/Minipupper_preliminary_setup.pdf)
 
-Plug in and turn on your mini-pupper
-
-1.  Make sure you have the necessary equipment:
+Make sure you have the necessary equipment:
 
     -   Mini-hdmi to hdmi adapter
 
@@ -25,6 +23,10 @@ Plug in and turn on your mini-pupper
 
     -   micro-SD card
 
+
+
+
+1.  Plug in and turn on your mini-pupper. Password is "mangdang"
 
 1.  Change hostname for easy SSH communication:
 

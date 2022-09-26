@@ -14,6 +14,10 @@ The data is 1 list consisting of 3 lists:
     dat[1][x] is the distance
     dat[2][x] is the confidende
 
+Set the correct USB port here it’s ttyUSB0:
+
+    s = ser.Serial(port="/dev/ttyUSB0",baudrate=230400)
+
 The program will first check if anything is less than 100mm to the pupper, and the confidence is more than 200
 
     if (((dat[1][i]) < 100) & (dat[2][i][2] > 200)):

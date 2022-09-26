@@ -1,4 +1,4 @@
-## Lidar demo: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/sequencer.py)
+## Demo: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/sequencer.py)
 The sequencer will imitate the joystick (joystick.py) and send messages via UDP to run_robot.py.
 
 run_robot.py will then decide what to do based on these messages. 

@@ -4,7 +4,7 @@
 
 This demo will use okdoLidar.py (written by Jonas Wehding).
 
-The demo will use the angle, distance, and confidence measured by the Lidar and progressed in okdoLidar.py.
+The demo will use the angle, distance, and confidence measured by the Lidar and processed in okdoLidar.py.
 
 The data is 1 list consisting of 3 lists:
 

@@ -2,7 +2,7 @@
 
 ## Needed python program in EAAA folder: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/blob/main/Robotics/QuadrupedRobot/EAAA/okdoLidar.py)
 
-## Setup the Lidar and serial communication: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Setup:-Lidar
+## Setup the Lidar and serial communication: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Setup:-Lidar)
 
 This demo will use okdoLidar.py (written by Jonas Wehding).
 

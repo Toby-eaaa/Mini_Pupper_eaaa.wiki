@@ -48,8 +48,15 @@ Custom demo programs to get you started on working with the Pupper and sensors:
 * [[Sequencer (Joystick remap)|Demo: Sequencer]]
 * [[Lidar demo with okdo|Demo: Lidar 360 distance measurements]]
 
-### New to Ubuntu? Here are some good links to get you started:
-* [Cheat sheet](https://www.guru99.com/linux-commands-cheat-sheet.html)
+### New to Ubuntu and python? Here are some good links to get you started:
+* [linux commands most used](https://kinsta.com/blog/linux-commands/)
+* [linux commands cheat sheet](https://www.guru99.com/linux-commands-cheat-sheet.html)
+* [Learn python in 30min ](https://youtu.be/WEm3EUdicDg)
+* [Comming from Java and want to learn python ](https://www.youtube.com/watch?v=xLovcfIugy8)
+* [Get to know the Raspberry Pi ](https://www.youtube.com/watch?v=BpJCAafw2qE)
+
+
+
 
 ### Resources:  
 * [Google Drive](https://drive.google.com/drive/folders/12FDFbZzO61Euh8pJI9oCxN-eLVm5zjyi?usp=sharing)

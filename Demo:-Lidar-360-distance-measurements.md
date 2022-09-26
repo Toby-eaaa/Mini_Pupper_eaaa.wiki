@@ -46,7 +46,8 @@ If so, different actions can be taken depending on the angle:
                     msg['rx'] = 0.1
                     msg['ly'] = 0.0
 
-
+For inspiration movements see the sequencer:
+## Sequencer: [Here](https://github.com/Toby-eaaa/Mini_Pupper_eaaa/wiki/Demo:-Sequencer)
 
 
 
